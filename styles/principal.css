@@ -294,14 +294,17 @@ li {
 }
 
 .footer {
-    background: #1a1a1a;
-    padding: 16px 0;
+    background:  linear-gradient(90deg, #ff6b9d, #9b59b6);
+    padding: 16px;
+    margin: 10px auto 0 auto;
     text-align: center;
 }
 
 .footer-text {
     color: #f6f6f6;
     font-size: 0.875rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    font-weight: 400;
 }
 
 .logo-social-links {
