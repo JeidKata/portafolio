@@ -1,111 +1,196 @@
 <!DOCTYPE html>
 <html lang="es">
+	<head>
+		<meta charset="UTF-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1.0" />
+		<title>Prueba</title>
+		<link
+			rel="stylesheet"
+			href="./styles/principal.css" />
+		<link
+			href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Krona+One&display=swap"
+			rel="stylesheet" />
+	</head>
 
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Prueba</title>
-        <link rel="stylesheet" href="./styles/principal.css">
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Krona+One&display=swap"
-            rel="stylesheet">
-    </head>
+	<body>
+		<div
+			class="decor-bg1"
+			aria-hidden="true"></div>
+		<div
+			class="decor-bg2"
+			aria-hidden="true"></div>
+		<header class="header">
+			<nav
+				class="header_menu"
+				aria-label="Navegación principal">
+				<a
+					class="header_menu_link gradient-text"
+					href="index.html"
+					>Inicio</a
+				>
+				<a
+					class="header_menu_link gradient-text"
+					href="about.html"
+					>Sobre mí</a
+				>
+				<a
+					class="header_menu_link gradient-text"
+					href="#projects"
+					>Proyectos</a
+				>
+			</nav>
+		</header>
 
-    <body>
-        <div class="decor-bg1" aria-hidden="true"></div>
-        <div class="decor-bg2" aria-hidden="true"></div>
-        <header class="header">
-            <nav class="header_menu" aria-label="Navegación principal">
-                <a class="header_menu_link gradient-text" href="index.html">Inicio</a>
-                <a class="header_menu_link gradient-text" href="#about">Sobre mí</a>
-                <a class="header_menu_link gradient-text" href="#projects">Proyectos</a>
-            </nav>
-        </header>
-
-        <main class="profile-section">
-            <figure class="profile-image-container">
-                <div class="profile-image-border"></div>
-                <img class="profile-image" src="data:image/jpeg;base64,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" alt="Jeidy Olaya - Desarrolladora Full-Stack">
-                <svg class="profile-svg" fill="none" aria-hidden="true">
-                    <defs>
-                        <linearGradient id="gradient1" >
-                            <stop offset="0%" stop-color="#ff6b9d" />
-                            <stop offset="100%" stop-color="#9b59b6" />
-                        </linearGradient>
-                    </defs>
-                    <path d="M3 37C40 7 120 7 205 37C290 67 370 7 407 37" stroke="url(#gradient1)" stroke-width="3"
-                        stroke-linecap="round" />
-                </svg>
-                <svg class="star-svg" fill="none" aria-hidden="true">
-                    <defs>
-                        <linearGradient id="starGradient" >
-                            <stop offset="0%" stop-color="#ff6b9d" />
-                            <stop offset="100%" stop-color="#9b59b6" />
-                        </linearGradient>
-                    </defs>
-                    <path
-                        d="M27.5 0L34.1 20.6L55 24.5L39.2 39.2L43.7 60.5L27.5 50.2L11.3 60.5L15.8 39.2L0 24.5L20.9 20.6L27.5 0Z"
-                        fill="url(#starGradient)" />
-                </svg>
-                <figcaption class="visually-hidden">Foto de perfil de Jeidy Olaya</figcaption>
-            </figure>
-            <section class="intro-section">
-                <h1 class="intro-title">
-                    Transforma tus ideas digitales en realidad
-                    <span class="gradient-text">con tecnología de vanguardia!</span>
-                </h1>
-                <p class="intro-desc">
-                    ¡Hola! Soy Jeidy Olaya, desarrolladora Full-Stack apasionada por la tecnología.
-                    Especializada en crear soluciones completas que van desde interfaces elegantes hasta arquitecturas
-                    robustas de backend.
-                </p>
-                <ul class="intro-stack-list">
-                    <li class="intro-stack">🚀 Frontend: React, Vue.js, TypeScript, Tailwind CSS</li>
-                    <li class="intro-stack intro-stack-back">⚡ Backend: Node.js, Python, PostgreSQL, MongoDB, AWS</li>
-                </ul>
-                <nav class="social-links" aria-label="Redes sociales">
-                    <h3 class="intro-subtitle">Accede a mis redes:</h3>
-                    <a class="social-link" href="https://github.com/JeidKata" target="_blank" rel="noopener">
-                        <img class="logo-social-links" src="./imagenes/github-mark-white.png" alt="logo GitHub">
-                        GitHub</a>
-                    <a class="social-link linkedin" href="https://www.linkedin.com/in/jeidy-olaya/" target="_blank" rel="noopener">
-                        <img class="logo-social-links" src="./imagenes/InBug-White.png" alt="logo LinkedIn">
-                        LinkedIn</a>
-                </nav>
-            </section>
-            <section class="tech-skills" aria-labelledby="stack-title">
-                <h2 class="tech-skills-title gradient-text" id="stack-title">Stack Tecnológico</h2>
-                <div class="tech-skills-grid">
-                    <article class="tech-skill-block">
-                        <h3 class="tech-skill-title gradient-text">Frontend</h3>
-                        <ul class="tech-skill-list">
-                            <!-- <li class="tech-skill-item">React &amp; Next.js</li>
+		<main class="profile-section">
+			<figure class="profile-image-container">
+				<div class="profile-image-border"></div>
+				<img
+					class="profile-image"
+					src="data:image/jpeg;base64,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"
+					alt="Jeidy Olaya - Desarrolladora Full-Stack" />
+				<svg
+					class="profile-svg"
+					fill="none"
+					aria-hidden="true">
+					<defs>
+						<linearGradient id="gradient1">
+							<stop
+								offset="0%"
+								stop-color="#ff6b9d" />
+							<stop
+								offset="100%"
+								stop-color="#9b59b6" />
+						</linearGradient>
+					</defs>
+					<path
+						d="M3 37C40 7 120 7 205 37C290 67 370 7 407 37"
+						stroke="url(#gradient1)"
+						stroke-width="3"
+						stroke-linecap="round" />
+				</svg>
+				<svg
+					class="star-svg"
+					fill="none"
+					aria-hidden="true">
+					<defs>
+						<linearGradient id="starGradient">
+							<stop
+								offset="0%"
+								stop-color="#ff6b9d" />
+							<stop
+								offset="100%"
+								stop-color="#9b59b6" />
+						</linearGradient>
+					</defs>
+					<path
+						d="M27.5 0L34.1 20.6L55 24.5L39.2 39.2L43.7 60.5L27.5 50.2L11.3 60.5L15.8 39.2L0 24.5L20.9 20.6L27.5 0Z"
+						fill="url(#starGradient)" />
+				</svg>
+				<figcaption class="visually-hidden">
+					Foto de perfil de Jeidy Olaya
+				</figcaption>
+			</figure>
+			<section class="intro-section">
+				<h1 class="intro-title">
+					Transforma tus ideas digitales en realidad
+					<span class="gradient-text"
+						>con tecnología de vanguardia!</span
+					>
+				</h1>
+				<p class="intro-desc">
+					¡Hola! Soy Jeidy Olaya, desarrolladora Full-Stack apasionada
+					por la tecnología. Especializada en crear soluciones
+					completas que van desde interfaces elegantes hasta
+					arquitecturas robustas de backend.
+				</p>
+				<ul class="intro-stack-list">
+					<li class="intro-stack">
+						🚀 Frontend: React, Vue.js, TypeScript, Tailwind CSS
+					</li>
+					<li class="intro-stack intro-stack-back">
+						⚡ Backend: Node.js, Python, PostgreSQL, MongoDB, AWS
+					</li>
+				</ul>
+				<nav
+					class="social-links"
+					aria-label="Redes sociales">
+					<h3 class="intro-subtitle">Accede a mis redes:</h3>
+					<a
+						class="social-link"
+						href="https://github.com/JeidKata"
+						target="_blank"
+						rel="noopener">
+						<img
+							class="logo-social-links"
+							src="./imagenes/github-mark-white.png"
+							alt="logo GitHub" />
+						GitHub</a
+					>
+					<a
+						class="social-link linkedin"
+						href="https://www.linkedin.com/in/jeidy-olaya/"
+						target="_blank"
+						rel="noopener">
+						<img
+							class="logo-social-links"
+							src="./imagenes/InBug-White.png"
+							alt="logo LinkedIn" />
+						LinkedIn</a
+					>
+				</nav>
+			</section>
+			<section
+				class="tech-skills"
+				aria-labelledby="stack-title">
+				<h2
+					class="tech-skills-title gradient-text"
+					id="stack-title">
+					Stack Tecnológico
+				</h2>
+				<div class="tech-skills-grid">
+					<article class="tech-skill-block">
+						<h3 class="tech-skill-title gradient-text">Frontend</h3>
+						<ul class="tech-skill-list">
+							<!-- <li class="tech-skill-item">React &amp; Next.js</li>
                             <li class="tech-skill-item">Vue.js &amp; Nuxt.js</li>
                             <li class="tech-skill-item">TypeScript</li>
                             <li class="tech-skill-item">Tailwind CSS</li> -->
-                            <li class="tech-skill-item">CSS</li>
-                            <li class="tech-skill-item">JavaScript</li>
-                        </ul>
-                    </article>
-                    <article class="tech-skill-block">
-                        <h3 class="tech-skill-title gradient-text">Backend</h3>
-                        <ul class="tech-skill-list">
-                            <!-- <li class="tech-skill-item backend">Node.js &amp; Express</li> -->
-                            <li class="tech-skill-item backend">Python &amp; Flask</li>
-                            <li class="tech-skill-item backend">PostgreSQL &amp; MongoDB</li>
-                            <li class="tech-skill-item backend">AWS &amp; Docker</li>
-                        </ul>
-                    </article>
-                    <article class="tech-skill-block">
-                        <h3 class="tech-skill-title gradient-text">Servidor</h3>
-                        <ul class="tech-skill-list">
-                            <li class="tech-skill-item servidor">Azure &amp; Docker</li>
-                        </ul>
-                    </article>
-                </div>
-            </section>
-        </main>
-        <footer class="footer">
-            <p class="footer-text">© 2024 Jeidy Olaya. Todos los derechos reservados.</p>
-    </body>
-
+							<li class="tech-skill-item">CSS</li>
+							<li class="tech-skill-item">JavaScript</li>
+						</ul>
+					</article>
+					<article class="tech-skill-block">
+						<h3 class="tech-skill-title gradient-text">Backend</h3>
+						<ul class="tech-skill-list">
+							<!-- <li class="tech-skill-item backend">Node.js &amp; Express</li> -->
+							<li class="tech-skill-item backend">
+								Python &amp; Flask
+							</li>
+							<li class="tech-skill-item backend">
+								PostgreSQL &amp; MongoDB
+							</li>
+							<li class="tech-skill-item backend">
+								AWS &amp; Docker
+							</li>
+						</ul>
+					</article>
+					<article class="tech-skill-block">
+						<h3 class="tech-skill-title gradient-text">Servidor</h3>
+						<ul class="tech-skill-list">
+							<li class="tech-skill-item servidor">
+								Azure &amp; Docker
+							</li>
+						</ul>
+					</article>
+				</div>
+			</section>
+		</main>
+		<footer class="footer">
+			<p class="footer-text">
+				© 2024 Jeidy Olaya. Todos los derechos reservados.
+			</p>
+		</footer>
+	</body>
 </html>
