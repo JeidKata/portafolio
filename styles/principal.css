@@ -7,7 +7,7 @@ body {
     margin: 0;
     font-family: 'Montserrat', Arial, sans-serif;
     background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
-    min-height: 100vh;
+    /* min-height: 100vh; */
     color: #f6f6f6;
     position: relative;
     overflow-x: hidden;
@@ -42,11 +42,41 @@ li {
     background: linear-gradient(90deg, #9b59b6, #ff6b9d);
 }
 
+.gradient-text {
+    background: linear-gradient(90deg, #ff6b9d, #9b59b6);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    color: transparent;
+}
+
+.header {
+    padding: 1%;
+}
+
+.header_menu {
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+
+.header_menu_link {
+    font-family: 'Montserrat', Arial, sans-serif;
+    padding: 16px 24px;
+    text-decoration: none;
+    transition: background 0.3s;/* este es para el efecto hover */
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.header_menu_link:hover {
+    background: rgba(255, 107, 157, 0.1);
+}
+
 .profile-section {
     position: relative;
-    max-width: 1200px;
-    margin: 0 auto;
-    padding-top: 80px;
+    /* max-width: 1200px; */
+    padding: 1%;
     z-index: 1;
     display: flex;
     flex-wrap: wrap;
@@ -68,7 +98,7 @@ li {
     inset: 0;
     border: 3px solid #ff6b9d;
     border-radius: 24px;
-    box-shadow: 0 0 32px 0 #ff6b9d33;
+    box-shadow: 0 0 32px 0 #ff6b9ca1;
     pointer-events: none;
 }
 
@@ -136,14 +166,6 @@ li {
     font-weight: 400;
     margin-bottom: 16px;
     color: #f6f6f6;
-}
-
-.intro-title .gradient-text {
-    background: linear-gradient(90deg, #ff6b9d, #9b59b6);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    color: transparent;
 }
 
 .intro-desc {
@@ -216,7 +238,7 @@ li {
     background: linear-gradient(90deg, #1a1a1a, #2d2d2d);
     border-radius: 16px;
     padding: 32px;
-    margin: 64px auto 0 auto;
+    margin: 0;
     max-width: 900px;
     border: 1px solid #ff6b9d33;
     z-index: 1;
@@ -228,16 +250,11 @@ li {
     font-weight: bold;
     text-align: center;
     margin-bottom: 32px;
-    background: linear-gradient(90deg, #ff6b9d, #9b59b6);
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
-    background-clip: text;
-    color: transparent;
 }
 
 .tech-skills-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr 1fr 1fr;
     gap: 32px;
 }
 
@@ -249,14 +266,6 @@ li {
     font-size: 1.25rem;
     font-weight: 600;
     margin-bottom: 16px;
-}
-
-.tech-skill-title.frontend {
-    color: #ff6b9d;
-}
-
-.tech-skill-title.backend {
-    color: #9b59b6;
 }
 
 .tech-skill-list {
