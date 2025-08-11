@@ -209,7 +209,7 @@ li {
 }
 
 .social-link:hover:after {
-    border-color: #fff;
+    background-color: #c4456949;
 }
 
 .tech-skills {
